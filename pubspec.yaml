@@ -1,0 +1,34 @@
+name: jp_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icons für iOS
+  cupertino_icons: ^1.0.8
+
+  # UI Goodies
+  google_fonts: ^6.2.1       
+  flutter_animate: ^4.2.0    
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1      
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/grafiken/
+    - assets/details/
+    - assets/hintergründe/
+    - assets/geld/
+    - assets/ingredients/
